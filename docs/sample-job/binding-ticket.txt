@@ -1,0 +1,49 @@
+INTERPOINT REPAIR BENCH / BINDING TICKET
+
+Source PEF SHA-256:  aa069999e720e1f9b00f25191af2e76326d5df0984d00c46fd65ac613ce09248
+Normalized request:  923a7acb0cdcf8ee06091c471ea89baf31827d4ddeb0a0c8142e05ed20a3a6b4
+Replacement PEF:     a5f7c26d55b02e0fb000c61bffbe0e2ecbf5e772b652c864c38106b03548128b
+Source logical pages requested: 1, 2, 3, 5, 7, 9, 10, 11
+
+Keep packet order. Insert each replacement at the original volume and leaf.
+Numbers below are source ordinals, NOT printed braille labels or device page numbers.
+Face order is logical front/back, NOT a prescription for paper feed or flipping.
+
+[ ] Packet sheet 1 / output vol 1, section 1
+    Destination: source volume 1, leaf 1; section 1, leaf 1.
+    Front: source p1 (requested).  Back: source p2 (requested).
+    Format: 26 cols x 16 rows, duplex; section rowgap 0.
+
+[ ] Packet sheet 2 / output vol 1, section 2
+    Destination: source volume 1, leaf 2; section 1, leaf 2.
+    Front: source p3 (requested).  Back: source p4 (companion; explicit blank page).
+    Format: 26 cols x 16 rows, duplex; section rowgap 0.
+
+[ ] Packet sheet 3 / output vol 1, section 3
+    Destination: source volume 1, leaf 3; section 1, leaf 3.
+    Front: source p5 (requested).  Back: implicit blank back (no source page).
+    Format: 26 cols x 16 rows, duplex; section rowgap 0.
+
+[ ] Packet sheet 4 / output vol 1, section 4
+    Destination: source volume 1, leaf 5; section 2, leaf 2.
+    Front: source p7 (requested).  Back: not embossed (simplex; no source page).
+    Format: 24 cols x 18 rows, simplex; section rowgap 1.
+
+[ ] Packet sheet 5 / output vol 2, section 1
+    Destination: source volume 2, leaf 1; section 1, leaf 1.
+    Front: source p8 (companion).  Back: source p9 (requested).
+    Format: 22 cols x 28 rows, duplex; section rowgap 2.
+
+[ ] Packet sheet 6 / output vol 2, section 2
+    Destination: source volume 2, leaf 2; section 1, leaf 2.
+    Front: source p10 (requested).  Back: implicit blank back (no source page).
+    Format: 22 cols x 28 rows, duplex; section rowgap 2.
+
+[ ] Packet sheet 7 / output vol 2, section 3
+    Destination: source volume 2, leaf 3; section 2, leaf 1.
+    Front: source p11 (requested).  Back: not embossed (simplex; no source page).
+    Format: 26 cols x 18 rows, simplex; section rowgap 0.
+
+[ ] Check paper, registration, margins and actual embosser compatibility separately.
+[ ] Check each face against the source and hand-verify output before rebinding.
+This packet stages files only. No device was contacted and no physical output is certified.

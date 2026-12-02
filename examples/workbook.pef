@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<pef xmlns="http://www.daisy.org/ns/2008/pef" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2008-1">
+  <head>
+    <meta>
+      <dc:title>Fold &amp; Field: A Bindery Sampler</dc:title>
+      <dc:creator>Interpoint Repair Bench project</dc:creator>
+      <dc:description>An original two-volume tactile workbook. Lowercase uncontracted English labels accompany dot-pattern study fields.</dc:description>
+      <dc:language>en</dc:language>
+      <dc:identifier>urn:interpoint:fold-and-field:study-01</dc:identifier>
+      <dc:format>application/x-pef+xml</dc:format>
+      <dc:rights>MIT; original example text, cells, and composition.</dc:rights>
+    </meta>
+  </head>
+  <body>
+    <volume cols="26" rows="16" rowgap="0" duplex="true">
+      <section>
+        <page>
+          <row>⠋⠕⠇⠙⠀⠁⠝⠙⠀⠋⠊⠑⠇⠙</row>
+          <row>⠿⠿⠿⠀⠀⠿⠿⠿⠀⠀⠿⠿⠿</row>
+          <row rowgap="1" />
+          <row>⠞⠓⠑⠀⠋⠕⠇⠙</row>
+          <row>⠇⠑⠋⠞⠀⠍⠑⠑⠞⠎⠀⠗⠊⠛⠓⠞</row>
+          <row>⠀⠇⠀⠀⠀⠀⠀⠸⠀</row>
+          <row>⠀⠀⠇⠀⠀⠀⠸⠀⠀</row>
+          <row>⠀⠀⠀⠇⠀⠸⠀⠀⠀</row>
+          <row>⠋⠊⠝⠙⠀⠞⠓⠑⠀⠍⠊⠙⠙⠇⠑</row>
+        </page>
+        <page>
+          <row>⠞⠓⠑⠀⠎⠑⠁⠍</row>
+          <row>⠞⠺⠕⠀⠇⠊⠝⠑⠎⠀⠍⠑⠑⠞</row>
+          <row>⠶⠶⠶⠀⠶⠶⠶</row>
+          <row>⠇⠀⠇⠀⠇⠀⠇</row>
+          <row>⠧⠤⠧⠤⠧⠤⠧</row>
+          <row rowgap="2" />
+          <row>⠋⠕⠇⠇⠕⠺⠀⠕⠝⠑⠀⠇⠊⠝⠑</row>
+          <row>⠞⠓⠑⠝⠀⠞⠗⠁⠉⠑⠀⠞⠓⠑⠀⠝⠑⠭⠞</row>
+        </page>
+        <page>
+          <row>⠞⠓⠑⠀⠃⠇⠁⠝⠅⠀⠗⠑⠛⠊⠎⠞⠑⠗</row>
+          <row>⠞⠥⠗⠝⠀⠕⠝⠑⠀⠇⠑⠁⠋</row>
+          <row>⠞⠓⠑⠀⠃⠁⠉⠅⠀⠊⠎⠀⠑⠍⠏⠞⠽</row>
+          <row rowgap="1">⠀⠿⠀⠀⠀⠿⠀⠀⠀⠿⠀</row>
+          <row>⠅⠑⠑⠏⠀⠞⠓⠑⠀⠏⠁⠊⠗</row>
+        </page>
+        <page />
+        <page rowgap="2">
+          <row>⠉⠇⠕⠎⠑⠀⠞⠓⠑⠀⠋⠕⠇⠙</row>
+          <row rowgap="3">⠕⠏⠑⠝⠀⠞⠓⠑⠀⠋⠕⠇⠙</row>
+          <row />
+          <row>⠕⠝⠑⠀⠇⠑⠁⠋⠀⠑⠝⠙⠎⠀⠓⠑⠗⠑</row>
+          <row>⠀⠇⠀⠇⠀⠇⠀</row>
+        </page>
+      </section>
+      <section cols="24" rows="18" rowgap="1" duplex="false">
+        <page>
+          <row>⠕⠝⠑⠀⠋⠁⠉⠑⠀⠕⠝⠇⠽</row>
+          <row>⠑⠁⠉⠓⠀⠇⠑⠁⠋⠀⠎⠞⠁⠝⠙⠎⠀⠁⠇⠕⠝⠑</row>
+          <row>⠿⠀⠿⠀⠿⠀⠿</row>
+          <row>⠞⠓⠑⠀⠕⠞⠓⠑⠗⠀⠋⠁⠉⠑⠀⠗⠑⠎⠞⠎</row>
+        </page>
+        <page rowgap="1">
+          <row>⠑⠙⠛⠑⠀⠁⠝⠙⠀⠍⠁⠗⠛⠊⠝</row>
+          <row rowgap="2">⠀⠇⠀⠀⠇⠀⠀⠇⠀</row>
+          <row />
+          <row>⠅⠑⠑⠏⠀⠃⠕⠞⠓⠀⠍⠁⠗⠛⠊⠝⠎</row>
+          <row>⠀⠀⠿⠀⠀⠿⠀⠀⠿⠀⠀</row>
+          <row>⠞⠥⠗⠝⠀⠞⠓⠑⠀⠇⠑⠁⠋</row>
+        </page>
+      </section>
+    </volume>
+    <volume cols="26" rows="18" rowgap="0" duplex="false">
+      <section cols="22" rows="28" rowgap="2" duplex="true">
+        <page>
+          <row>⠞⠓⠑⠀⠇⠕⠺⠀⠎⠊⠭</row>
+          <row>⠗⠑⠁⠙⠀⠑⠁⠉⠓⠀⠃⠁⠝⠙</row>
+          <row rowgap="1" />
+          <row>⠀⠁⠂⠃⠄⠅⠆⠇⠈⠉⠊⠋⠌⠍⠎⠏</row>
+          <row>⠐⠑⠒⠓⠔⠕⠖⠗⠘⠙⠚⠛⠜⠝⠞⠟</row>
+          <row>⠠⠡⠢⠣⠤⠥⠦⠧⠨⠩⠪⠫⠬⠭⠮⠯</row>
+          <row>⠰⠱⠲⠳⠴⠵⠶⠷⠸⠹⠺⠻⠼⠽⠾⠿</row>
+          <row>⠉⠕⠍⠏⠁⠗⠑⠀⠋⠥⠇⠇⠀⠉⠑⠇⠇⠎</row>
+          <row rowgap="3">⠀⠿⠀⠀⣿⠀</row>
+          <row>⠎⠊⠭⠀⠞⠓⠑⠝⠀⠑⠊⠛⠓⠞</row>
+        </page>
+        <page rowgap="1">
+          <row>⠞⠓⠑⠀⠓⠊⠛⠓⠀⠙⠕⠞⠎</row>
+          <row>⠉⠕⠝⠞⠊⠝⠥⠑⠀⠞⠓⠑⠀⠋⠊⠑⠇⠙</row>
+          <row>⡀⡁⡂⡃⡄⡅⡆⡇⡈⡉⡊⡋⡌⡍⡎⡏</row>
+          <row>⡐⡑⡒⡓⡔⡕⡖⡗⡘⡙⡚⡛⡜⡝⡞⡟</row>
+          <row>⡠⡡⡢⡣⡤⡥⡦⡧⡨⡩⡪⡫⡬⡭⡮⡯</row>
+          <row>⡰⡱⡲⡳⡴⡵⡶⡷⡸⡹⡺⡻⡼⡽⡾⡿</row>
+          <row>⢀⢁⢂⢃⢄⢅⢆⢇⢈⢉⢊⢋⢌⢍⢎⢏</row>
+          <row>⢐⢑⢒⢓⢔⢕⢖⢗⢘⢙⢚⢛⢜⢝⢞⢟</row>
+          <row>⢠⢡⢢⢣⢤⢥⢦⢧⢨⢩⢪⢫⢬⢭⢮⢯</row>
+          <row>⢰⢱⢲⢳⢴⢵⢶⢷⢸⢹⢺⢻⢼⢽⢾⢿</row>
+          <row>⣀⣁⣂⣃⣄⣅⣆⣇⣈⣉⣊⣋⣌⣍⣎⣏</row>
+          <row>⣐⣑⣒⣓⣔⣕⣖⣗⣘⣙⣚⣛⣜⣝⣞⣟</row>
+          <row>⣠⣡⣢⣣⣤⣥⣦⣧⣨⣩⣪⣫⣬⣭⣮⣯</row>
+          <row>⣰⣱⣲⣳⣴⣵⣶⣷⣸⣹⣺⣻⣼⣽⣾⣿</row>
+          <row rowgap="2">⠀⣿⠀</row>
+        </page>
+        <page>
+          <row>⠗⠑⠎⠑⠞⠀⠞⠓⠑⠀⠎⠓⠑⠑⠞</row>
+          <row>⠞⠓⠊⠎⠀⠋⠁⠉⠑⠀⠑⠝⠙⠎⠀⠁⠀⠎⠑⠞</row>
+          <row>⣿⠀⠿⠀⣿⠀⠿</row>
+          <row rowgap="3" />
+          <row>⠇⠑⠁⠧⠑⠀⠞⠓⠑⠀⠃⠁⠉⠅⠀⠉⠇⠑⠁⠗</row>
+        </page>
+      </section>
+      <section>
+        <page>
+          <row>⠞⠓⠑⠀⠎⠏⠁⠉⠑⠗</row>
+          <row />
+          <row rowgap="2">⠀⠀⠀⠀</row>
+          <row>⠑⠍⠏⠞⠽⠀⠗⠕⠺⠀⠁⠃⠕⠧⠑</row>
+          <row>⠋⠕⠥⠗⠀⠃⠇⠁⠝⠅⠀⠉⠑⠇⠇⠎⠀⠁⠃⠕⠧⠑</row>
+          <row>⠀⠿⠀⠀⠿⠀</row>
+        </page>
+        <page>
+          <row>⠋⠊⠑⠇⠙⠀⠝⠕⠞⠑⠎</row>
+          <row>⠞⠗⠁⠉⠑⠀⠑⠁⠉⠓⠀⠏⠁⠊⠗</row>
+          <row>⠉⠇⠕⠎⠑⠀⠞⠓⠑⠀⠃⠕⠕⠅</row>
+          <row>⠿⠀⠀⠿⠀⠀⠿</row>
+        </page>
+      </section>
+    </volume>
+  </body>
+</pef>

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "interpoint-repair-bench"
+version = "1.0.0"
+description = "Prepare replacement sheets from a finished PEF braille book. Map requested pages to physical faces, preserve companion sides and verify the resulting job offline."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+readme = "README.md"
+dependencies = []
+
+[tool.setuptools]
+packages = ["interpoint"]
+
+[tool.setuptools.package-data]
+interpoint = ["assets/*"]
