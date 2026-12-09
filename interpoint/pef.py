@@ -64,11 +64,19 @@ def xml_root(raw):
         text=raw.decode(enc)
     except UnicodeError:
         raise RepairError("PEF must use UTF-8 or UTF-16.") from None
+    if text.startswith("\ufeff"):
+        # A second BOM would hide the XML declaration from the check below.
+        raise RepairError("Invalid XML in PEF.")
     declaration=re.match(r"\s*<\?xml\s+(.*?)\?>",text,re.S)
     if declaration:
         d=re.search(r"encoding\s*=\s*['\"]([^'\"]+)",declaration[1],re.I)
-        if d and d[1].strip().lower().replace("_","-") not in (
-                {"utf-8","utf8"} if enc=="utf-8-sig" else {"utf-16","utf-16le","utf-16be"}):
+        supported={"utf-8","utf8"}
+        if enc!="utf-8-sig":
+            # Parsing decoded Unicode hides a contradictory byte-order label.
+            # Match explicit UTF-16LE/BE declarations to the BOM or signature.
+            endian="le" if raw.startswith((b"\xff\xfe",b"<\x00")) else "be"
+            supported={"utf-16","utf-16"+endian}
+        if d and d[1].strip().lower().replace("_","-") not in supported:
             raise RepairError("Unsupported or inconsistent XML encoding.")
     if "\0" in text or re.search(r"<!\s*(DOCTYPE|ENTITY)\b",text,re.I):
         raise RepairError("DTD and entity declarations are not supported.")
