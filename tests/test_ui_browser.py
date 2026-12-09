@@ -8,28 +8,46 @@ import tempfile
 import unittest
 
 try:
-    from playwright.sync_api import sync_playwright
+    from playwright import sync_api as playwright_api
 except ImportError:
-    sync_playwright=None
+    playwright_api=None
 
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/"examples/workbook.pef"
 REQUEST=ROOT/"examples/request.json"
 
 
+def _browser_required():
+    return "1" in {os.environ.get("ATLAS_REQUIRE_BROWSER"),os.environ.get("LANE_REQUIRE_BROWSER")}
+
+
+def _launch_browser(playwright):
+    executable=os.getenv("ATLAS_BROWSER_EXE") or None
+    try:
+        return playwright.chromium.launch(executable_path=executable)
+    except playwright_api.Error as error:
+        # Playwright can be installed without its separate browser download.
+        # Only that optional dependency may skip: bad explicit paths, required
+        # browser gates and all other launch errors must remain failures.
+        if (not executable and not _browser_required()
+                and "Executable doesn't exist at " in str(error)):
+            raise unittest.SkipTest("Chromium developer browser not installed") from None
+        raise
+
+
 class RepairDesk(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        if not sync_playwright:
-            if "1" in {os.environ.get("ATLAS_REQUIRE_BROWSER"),os.environ.get("LANE_REQUIRE_BROWSER")}:
+        if playwright_api is None:
+            if _browser_required():
                 raise RuntimeError("The browser gate requires Playwright and a Chromium browser.")
             raise unittest.SkipTest("Browser developer dependency not installed")
         cls.tmp=tempfile.TemporaryDirectory()
         cls.addClassCleanup(cls.tmp.cleanup)
         cls.root=Path(cls.tmp.name);cls.frozen=cls.root/"frozen"
         cls.cli("plan",SOURCE,REQUEST,"--out",cls.frozen)
-        cls.pw=sync_playwright().start();cls.addClassCleanup(cls.pw.stop)
-        cls.browser=cls.pw.chromium.launch(executable_path=os.getenv("ATLAS_BROWSER_EXE") or None)
+        cls.pw=playwright_api.sync_playwright().start();cls.addClassCleanup(cls.pw.stop)
+        cls.browser=_launch_browser(cls.pw)
         cls.addClassCleanup(cls.browser.close)
 
     @staticmethod
