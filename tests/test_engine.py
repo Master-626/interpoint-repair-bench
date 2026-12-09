@@ -1,7 +1,6 @@
 """Decision, fidelity, packet binding and failure/recovery tests, without devices."""
 import contextlib
 import copy
-import hashlib
 import io
 import itertools
 import json
@@ -15,7 +14,7 @@ from interpoint import RepairError,plan
 from interpoint.__main__ import main
 from interpoint.audit import audit,profile
 from interpoint.delivery import fresh,verify,write_packet
-from interpoint.pef import D,P,canonical,load_request,read_book,sha
+from interpoint.pef import P,canonical,load_request,read_book,sha
 
 BASE=Path(__file__).resolve().parents[1]
 EX=BASE/"examples"

@@ -20,15 +20,29 @@ def main(argv=None):
             p.add_argument("packet_directory",type=Path)
     get=sub.add_parser("init-request",help="bind one-based source page ordinals to the PEF edition")
     get.add_argument("source",type=Path)
-    get.add_argument("--pages",type=int,nargs="+",required=True)
+    get.add_argument("--pages",type=int,nargs="+",help="one-based source page ordinals")
+    get.add_argument("--page-range",type=int,nargs=2,action="append",metavar=("FIRST","LAST"),
+                     help="inclusive source page range; repeat or combine with --pages")
     get.add_argument("--out",type=Path,required=True)
     args=cli.parse_args(argv)
+    if args.command=="init-request" and not (args.pages or args.page_range):
+        get.error("one of --pages or --page-range is required")
     try:
         if args.command=="init-request":
             raw=bounded(args.source,LIMIT_SOURCE)
             volumes=read_book(raw)
             count=sum(len(s["pages"]) for v in volumes for s in v["sections"])
-            data=canonical(normalized(dict(schema=1,source_sha256=sha(raw),pages=args.pages),sha(raw),count))
+            source_hash=sha(raw)
+            request=dict(schema=1,source_sha256=source_hash,pages=args.pages)
+            if args.page_range:
+                # Validate explicit ordinals as before, then merge bounded ranges.
+                pages=set(normalized(request,source_hash,count)["pages"]) if args.pages else set()
+                for first,last in args.page_range:
+                    if not 1<=first<=last<=count:
+                        raise RepairError(f"--page-range requires 1 <= FIRST <= LAST <= {count}.")
+                    pages.update(range(first,last+1))
+                request["pages"]=sorted(pages)
+            data=canonical(normalized(request,source_hash,count))
             if args.out.exists() or args.out.is_symlink():
                 raise RepairError("Destination already exists.")
             args.out.parent.mkdir(parents=True,exist_ok=True)

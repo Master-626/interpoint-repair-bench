@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 from xml.etree import ElementTree as ET
-from .pef import D,DC,NS,P,ORDER,RepairError,canonical,normalized,read_book,sha
+from .pef import DC,NS,ORDER,canonical,normalized,read_book,sha
 
 
 def _absent(role):
