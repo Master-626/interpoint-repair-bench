@@ -16,3 +16,14 @@ packages = ["interpoint"]
 
 [tool.setuptools.package-data]
 interpoint = ["assets/*"]
+
+[tool.ruff]
+target-version = "py310"
+
+[tool.ruff.lint]
+# Check imports, syntax and undefined names without reformatting the existing code.
+select = ["E4", "E9", "F"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

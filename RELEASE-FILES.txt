@@ -1,6 +1,7 @@
 .gitattributes
 .github/workflows/release.yml
 .gitignore
+CHANGES.md
 LICENSE
 README.md
 README.zh-CN.md
@@ -33,8 +34,11 @@ interpoint/engine.py
 interpoint/pef.py
 interpoint/web.py
 pyproject.toml
+tests/test_browser_setup.py
+tests/test_cli_ranges.py
 tests/test_engine.py
 tests/test_examples_workbook.py
+tests/test_pef_encoding.py
 tests/test_ui_browser.py
 tools/build_demo.py
 tools/build_release.py
