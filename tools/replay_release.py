@@ -1,5 +1,9 @@
 """Extract, rebuild and exercise the exact edition a second reviewer would receive."""
-import hashlib, subprocess, tempfile, sys, zipfile
+import hashlib
+import subprocess
+import tempfile
+import sys
+import zipfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 def run(argv,cwd):subprocess.run([sys.executable,"-B",*map(str,argv)],cwd=cwd,check=True)
